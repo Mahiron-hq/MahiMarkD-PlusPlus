@@ -13,15 +13,15 @@
 
 <p align="center">
 <a href="https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest"><img src="https://img.shields.io/github/v/release/Mahiron-hq/MahiMarkD-PlusPlus?style=flat-square" alt="Release"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-green?style=flat-square" alt="License"></a>
-<a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555?style=flat-square" alt="Platform"></a>
-<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-1.95-orange?style=flat-square" alt="Rust"></a>
-<a href="https://notepad-plus-plus.org/"><img src="https://img.shields.io/badge/Notepad%2B%2B-8.4.1%2B-555?style=flat-square" alt="Notepad++"></a>
-<a href="#requirements"><img src="https://img.shields.io/badge/arch-x64%20%7C%20x86%20%7C%20ARM64-555?style=flat-square" alt="Arch"></a>
+<a href="LICENSE"><img src="assets/badges/license.svg" alt="License"></a>
+<a href="#requirements"><img src="assets/badges/platform.svg" alt="Platform"></a>
+<a href="https://www.rust-lang.org"><img src="assets/badges/rust.svg" alt="Rust"></a>
+<a href="https://notepad-plus-plus.org/"><img src="assets/badges/notepad-plus-plus.svg" alt="Notepad++"></a>
+<a href="#requirements"><img src="assets/badges/arch.svg" alt="Arch"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
+<a href="https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest"><img src="assets/badges/download.svg" alt="Download"></a>
 </p>
 
 <p align="center">
