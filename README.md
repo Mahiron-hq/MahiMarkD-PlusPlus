@@ -1,36 +1,53 @@
 <div align="center">
 
+<a href="resources/icon.ico"><img src="resources/icon.ico" width="96" alt="MahiMarkD++ icon"></a>
+
 # MahiMarkD++
 
-**Fast, lightweight Markdown preview for Notepad++, written in Rust**
-<br>
-**Быстрый и лёгкий предпросмотр Markdown для Notepad++, написанный на Rust**
+---
 
-[![Release](https://img.shields.io/github/v/release/Mahiron-hq/MahiMarkD-PlusPlus?style=flat-square&label=release)](https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#)
-[![Notepad++](https://img.shields.io/badge/Notepad%2B%2B-8.4.1%2B-90E59A?style=flat-square&logo=notepadplusplus&logoColor=black)](https://notepad-plus-plus.org/)
-[![Arch](https://img.shields.io/badge/arch-x64%20%7C%20x86%20%7C%20ARM64-555?style=flat-square)](#)
-[![Rust](https://img.shields.io/badge/Rust-2024-CE422B?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+<p align="center">
+<b>Fast, lightweight Markdown preview for Notepad++, written in Rust</b><br>
+<b>Быстрый и лёгкий предпросмотр Markdown для Notepad++, написанный на Rust</b>
+</p>
 
-**[English](#english)** · **[Русский](#русский)**
+<p align="center">
+<a href="https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest"><img src="https://img.shields.io/github/v/release/Mahiron-hq/MahiMarkD-PlusPlus?style=flat-square" alt="Release"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-green?style=flat-square" alt="License"></a>
+<a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555?style=flat-square" alt="Platform"></a>
+<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-1.95-orange?style=flat-square" alt="Rust"></a>
+<a href="https://notepad-plus-plus.org/"><img src="https://img.shields.io/badge/Notepad%2B%2B-8.4.1%2B-555?style=flat-square" alt="Notepad++"></a>
+<a href="#requirements"><img src="https://img.shields.io/badge/arch-x64%20%7C%20x86%20%7C%20ARM64-555?style=flat-square" alt="Arch"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest"><img src="https://img.shields.io/badge/Download-latest-blue?style=for-the-badge" alt="Download"></a>
+</p>
+
+<p align="center">
+<b><a href="#english">English</a></b> · <b><a href="#русский">Русский</a></b>
+</p>
 
 </div>
-
-| | |
-|---|---|
-| Platform | Windows 10/11, Notepad++ 8.4.1+ (x64, x86, ARM64) |
-| License | GPL-3.0 |
-| Download | [Releases](https://github.com/Mahiron-hq/MahiMarkD-PlusPlus/releases/latest) |
-| Languages | English, Russian |
 
 ---
 
 ## English
 
-MahiMarkD++ shows the rendered document in a panel next to the editor and keeps it in sync while you type and scroll. It is native code written in Rust and ships as a single DLL with everything inside.
+MahiMarkD++ shows the rendered document in a panel next to the editor and keeps it in sync while you type and scroll. It is native code written in Rust and ships as a single DLL with everything inside. Changes: [CHANGELOG.md](CHANGELOG.md).
 
-![Editor and preview side by side](docs/screenshot-light.png)
+<a href="docs/screenshot-light.webp"><img src="docs/screenshot-light.webp" width="800" alt="Editor and preview side by side"></a>
+
+### Contents
+
+- [Why MahiMarkD++](#why-mahimarkd)
+- [Features](#features)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Settings](#settings)
+- [Privacy](#privacy)
+- [Building](#building)
 
 ### Why MahiMarkD++
 
@@ -50,7 +67,7 @@ MahiMarkD++ shows the rendered document in a panel next to the editor and keeps 
 - Math with KaTeX: `$inline$`, `$$display$$` and ```` ```math ```` blocks.
 - Local images and relative links. Links to other files open in Notepad++, and web links open in the browser.
 
-![Tables and math](docs/screenshot-math.png)
+<a href="docs/screenshot-math.webp"><img src="docs/screenshot-math.webp" width="800" alt="Tables and math"></a>
 
 #### Navigation
 
@@ -64,7 +81,7 @@ MahiMarkD++ shows the rendered document in a panel next to the editor and keeps 
 - Light and dark themes. The Auto theme follows the colors of the Notepad++ editor theme.
 - Export to a single self-contained HTML file with highlighting and math, to PDF (A4 or Letter) and to Word (DOCX).
 
-![Dark theme](docs/screenshot-dark.png)
+<a href="docs/screenshot-dark.webp"><img src="docs/screenshot-dark.webp" width="800" alt="Dark theme"></a>
 
 ### Requirements
 
@@ -113,6 +130,10 @@ Settings are stored in `MahiMarkD++.json` in the Notepad++ plugin config folder 
 
 The WebView2 cache is kept in `%LOCALAPPDATA%\MahiMarkD++\WebView2`.
 
+### Privacy
+
+MahiMarkD++ has no telemetry and uses no online services. The only network requests are the web images your document links to. Documents stay on your computer; the plugin keeps only its settings file and the WebView2 cache listed above.
+
 ### Building
 
 Requires Rust 1.95+ with the MSVC toolchain and the Visual Studio Build Tools (C++ x64/x86 and ARM64 components for all targets).
@@ -125,19 +146,24 @@ cargo build --release
 
 `package.ps1` builds x64, x86 and ARM64, puts the archives into `dist\` and writes `SHA256SUMS.txt`.
 
-### License
-
-Copyright (C) 2026 Lev Burmistrov (Mahiron-hq).
-
-MahiMarkD++ is free software under the [GNU General Public License v3.0](LICENSE). Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
 ---
 
 ## Русский
 
-MahiMarkD++ показывает готовый документ в панели рядом с редактором и обновляет её, пока вы печатаете и прокручиваете текст. Это нативный код на Rust: плагин поставляется одной DLL, в которой уже есть всё нужное.
+MahiMarkD++ показывает готовый документ в панели рядом с редактором и обновляет её, пока вы печатаете и прокручиваете текст. Это нативный код на Rust: плагин поставляется одной DLL, в которой уже есть всё нужное. История изменений: [CHANGELOG.md](CHANGELOG.md).
 
-![Редактор и превью рядом](docs/screenshot-light.png)
+<a href="docs/screenshot-light.webp"><img src="docs/screenshot-light.webp" width="800" alt="Редактор и превью рядом"></a>
+
+### Содержание
+
+- [Почему MahiMarkD++](#почему-mahimarkd)
+- [Возможности](#возможности)
+- [Требования](#требования)
+- [Установка](#установка)
+- [Использование](#использование)
+- [Настройки](#настройки)
+- [Конфиденциальность](#конфиденциальность)
+- [Сборка](#сборка)
 
 ### Почему MahiMarkD++
 
@@ -157,7 +183,7 @@ MahiMarkD++ показывает готовый документ в панели
 - Формулы KaTeX: `$строчные$`, `$$выносные$$` и блоки ```` ```math ````.
 - Локальные картинки и относительные ссылки. Ссылки на другие файлы открываются в Notepad++, веб-ссылки в браузере.
 
-![Таблицы и формулы](docs/screenshot-math.png)
+<a href="docs/screenshot-math.webp"><img src="docs/screenshot-math.webp" width="800" alt="Таблицы и формулы"></a>
 
 #### Навигация
 
@@ -171,7 +197,7 @@ MahiMarkD++ показывает готовый документ в панели
 - Светлая и тёмная темы. Тема Auto берёт цвета текущей темы редактора Notepad++.
 - Экспорт в один самодостаточный HTML-файл с подсветкой и формулами, в PDF (A4 или Letter) и в Word (DOCX).
 
-![Тёмная тема](docs/screenshot-dark.png)
+<a href="docs/screenshot-dark.webp"><img src="docs/screenshot-dark.webp" width="800" alt="Тёмная тема"></a>
 
 ### Требования
 
@@ -220,6 +246,10 @@ WebView2 уже входит в Windows 11 и обновлённую Windows 10.
 
 Кэш WebView2 хранится в `%LOCALAPPDATA%\MahiMarkD++\WebView2`.
 
+### Конфиденциальность
+
+В MahiMarkD++ нет телеметрии и онлайн-сервисов. В сеть уходят только запросы веб-картинок, на которые ссылается сам документ. Документы остаются на вашем компьютере, а плагин хранит только файл настроек и кэш WebView2, указанные выше.
+
 ### Сборка
 
 Нужны Rust 1.95+ с MSVC и Visual Studio Build Tools (компоненты C++ x64/x86 и ARM64 для всех целей).
@@ -232,8 +262,17 @@ cargo build --release
 
 `package.ps1` собирает x64, x86 и ARM64, кладёт архивы в `dist\` и записывает `SHA256SUMS.txt`.
 
-### Лицензия
+---
 
-Copyright (C) 2026 Lev Burmistrov (Mahiron-hq).
+## License / Лицензия
 
-MahiMarkD++ - свободная программа под лицензией [GNU General Public License v3.0](LICENSE). Сторонние компоненты и их лицензии перечислены в [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- Code / Код: [GNU General Public License v3.0](LICENSE)
+- Third-party components / Сторонние компоненты: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
+
+---
+
+<div align="center">
+<sub>Copyright © 2026 Lev Burmistrov (Mahiron-hq)</sub>
+<br>
+<sub>Mahiron.HQ@protonmail.com | <a href="https://t.me/mahiron_hq">t.me/mahiron_hq</a></sub>
+</div>
